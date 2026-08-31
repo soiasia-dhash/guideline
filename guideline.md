@@ -514,7 +514,7 @@ Selection is itself a value judgement and should be made with the community, not
 
 | Criterion | Guiding question (from Section 7) | Score |
 |---|---|---|
-| Cultural and historical significance | Does the resource carry social, political, or religious narrative value — as with the Aceh royal tombstones, whose inscriptions document the spread of Islam in Nusantara? | /10 |
+| Cultural and historical significance | Does the resource carry social, political, or religious narrative value, as with the Aceh royal tombstones, whose inscriptions document the spread of Islam in Nusantara? | /10 |
 | Preservation urgency | Is the resource threatened by weathering, climate, or human activity? UB's temples (from AD 760 onward) and many tombstones already show erosion, discoloration, and cracking. | /10 |
 | Risk of loss of living knowledge | Is intangible heritage endangered by the decline of its practitioners? TU prioritized the Sarangi precisely because the tradition, passed down within specific families, is fading. | /10 |
 | Expert and community input | Have specialists assessed condition and value, and are stakeholders shaping priorities, as USK did with MAPESA and BPK Wilayah I? | /10 |
