@@ -29,7 +29,7 @@ This guideline sets out the basic principles for collecting, documenting, and re
 
 Designed to support participation by a wide range of actors, including researchers, university students, partner institutions, and local communities, the framework enables sustainable, collaborative data collection across diverse heritage contexts in the Asia-Pacific region (APAC). It is positioned as a general draft guideline, intended to be adapted into local guidelines that reflect each site's culture, history, and customs.
 
-Informed by three pilot projects carried out in 2024 covering a stone monument (USK), a built monument (UB), and an intangible musical tradition (TU), the guideline demonstrates that a single framework can accommodate diverse forms of cultural heritage.
+Informed by three pilot projects, launched in 2024 and still ongoing, covering a stone monument (USK), a built monument (UB), and an intangible musical tradition (TU), the guideline demonstrates that a single framework can accommodate diverse forms of cultural heritage.
 
 These pilots also reveal a common documentation lifecycle, including preparation, acquisition, processing, archiving, and sharing, despite requiring different tools, expertise, and ethical safeguards. They highlight the importance of a shared framework that is sufficiently flexible to accommodate local contexts and practices, making local adaptation a fundamental design requirement of DHASH.
 
