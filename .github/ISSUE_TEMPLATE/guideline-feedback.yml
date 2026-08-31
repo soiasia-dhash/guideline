@@ -1,0 +1,59 @@
+name: Guideline feedback
+description: Comment on a specific section of the DHASH Data Collection Guideline
+title: "[Section X.X] Short summary of your feedback"
+labels: ["feedback"]
+body:
+  - type: dropdown
+    id: section
+    attributes:
+      label: Section
+      description: Which section of guideline.md does this concern?
+      options:
+        - "1. Introduction"
+        - "2. Background and Concept"
+        - "3. Purpose"
+        - "4. Data Collection Principles"
+        - "5. Who This Guideline Is For"
+        - "6. Types of Cultural Data"
+        - "7. Selecting Cultural Resources"
+        - "8. Data Collection Methods"
+        - "9. Data Processing and 3D Reconstruction"
+        - "10. Metadata and Data Description"
+        - "11. Ethics and Community Consent"
+        - "12. Data Organization, Storage, Sharing, and Access"
+        - "13. Uploading Data to the DHASH Platform"
+        - "14. Challenges and Lessons Learned"
+        - "15. Expected Outputs and Outcomes"
+        - "16. Future Development and Sustainability"
+        - "References / Figures / Whole document"
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type of feedback
+      options:
+        - Unclear — hard to understand or ambiguous
+        - Incorrect — factually wrong or outdated
+        - Missing — something should be added
+        - Suggestion — improvement idea
+        - Question
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Your feedback
+      description: Quote the relevant text if helpful, and describe the problem or idea.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Suggested wording (optional)
+      description: If you already have replacement or additional text in mind, put it here.
+  - type: input
+    id: site
+    attributes:
+      label: Your site / affiliation (optional)
+      placeholder: e.g., USK, UB, IOE-TU, Keio, community partner

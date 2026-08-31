@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use or adapt this guideline, please cite it as below."
+title: "DHASH Data Collection Guideline: A Community-Centric Framework for Digitizing Asia-Pacific Cultural Heritage"
+version: "1.0"
+date-released: "2026-08-31"
+type: dataset
+authors:
+  - name: "DHASH Working Group (IOE-TU, Keio University, Universitas Brawijaya, Universitas Syiah Kuala)"
+contact:
+  - family-names: "Miyakita"
+    given-names: "Goki"
+    affiliation: "Keio University"
+repository-code: "https://github.com/soiasia-dhash/guideline"
+keywords:
+  - digital humanities
+  - cultural heritage
+  - 3D digitization
+  - photogrammetry
+  - metadata
+  - Asia-Pacific
+  - open science
+license: CC-BY-4.0

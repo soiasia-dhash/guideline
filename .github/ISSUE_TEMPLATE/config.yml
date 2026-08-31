@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 💬 Open-ended discussion
+    url: https://github.com/soiasia-dhash/guideline/discussions
+    about: For general ideas, questions, and conversations that aren't tied to a specific section, use Discussions instead.
