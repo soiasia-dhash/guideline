@@ -13,6 +13,7 @@ This version consolidates the internal drafting and review process carried out a
 - 16 sections covering the full documentation lifecycle: principles, resource selection, 3D-centered collection methods (close-range scanning / photogrammetry, audio as supplementary), step-by-step processing workflows, metadata & paradata, multilingual metadata, ethics & community consent, sensitive-data handling, storage & sharing, the DHASH platform and its open standards (IIIF, TEI, LOD, Voyager, Omeka S), lessons learned, and sustainability.
 - 9 figures: field photographs from the USK, UB, and IOE-TU pilots plus workflow diagrams (documentation lifecycle adapted from the ALLEA FAIR data lifecycle; 3D digitization approaches; metadata/paradata layers).
 - 20 references, including the DARIAH *Social Justice in the Digital Humanities* course, the CARE & FAIR principles, COAR multilingual repository recommendations, and ALLEA (2020).
+- Appendix A: Cultural Resource Selection Self-Assessment Sheet (1–10 scoring on the Section 7 criteria with a pentagon radar chart), including a fill-in Word version in `appendix/`.
 
 **Development history (internal drafts, 2024–2026)**
 

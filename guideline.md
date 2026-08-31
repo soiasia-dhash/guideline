@@ -130,6 +130,8 @@ Selection involves value judgements and should be made together with the communi
 
 **Record the selection reasoning.** The rationale for selecting (or deferring) each resource (who proposed it, which criteria applied, who was consulted, and why it was prioritized) should itself be documented and kept as part of the resource's paradata (see Section 10), so that selection remains transparent and can be revisited as circumstances change.
 
+A self-assessment sheet based on these five criteria is provided in [Appendix A](#appendix-a-cultural-resource-selection-self-assessment-sheet), with a fill-in Word version available in the [appendix/](appendix/) folder.
+
 ## 8. Data Collection Methods
 
 This section gives medium-specific, field-tested procedures drawn from the three pilots. Treat them as adaptable templates; always run trials and tune the method to the specific object, site, and equipment. The procedures are worked examples: the devices and software named are placeholders for any equivalent tool, and each numbered sequence should be read as a general pattern (prepare and plan, capture systematically with sufficient coverage and overlap, verify on site, back up immediately) to be adapted to local equipment and conditions.
@@ -490,3 +492,52 @@ The framework is deliberately replicable. The pilots already point to extensions
 18. Taylor, D. (2003). The Archive and the Repertoire: Performing Cultural Memory in the Americas. Durham, NC: Duke University Press.
 19. Wilkinson, M. D., Dumontier, M., Aalbersberg, I. J., et al. (2016). The FAIR Guiding Principles for scientific data management and stewardship. Scientific Data, 3, 160018. https://doi.org/10.1038/sdata.2016.18
 20. Zerbi, A., & Mikolajewska, S. (2022). Digitization of Cultural Heritage: The Farnese Theatre in Parma. In F. M. Ugliotti & A. Osello (Eds.), Handbook of Research on Implementing Digital Reality and Interactive Technologies to Achieve Society 5.0 (pp. 416–447). Hershey, PA: IGI Global. https://doi.org/10.4018/978-1-6684-4854-0.ch018
+
+## Appendix A. Cultural Resource Selection Self-Assessment Sheet
+
+*Appendix to Section 7 (Selecting Cultural Resources) · shared score anchors for consistent assessment*
+
+Selection is itself a value judgement and should be made with the community, not for it. This sheet turns the five criteria of Section 7 into a 1–10 self-assessment: score each criterion together with community representatives, plot the scores on the pentagon radar chart, and record the reasoning.
+
+> 📄 A fill-in Word version of this sheet is available at [appendix/DHASH_Appendix_Selection_Sheet_v1.0.docx](appendix/DHASH_Appendix_Selection_Sheet_v1.0.docx).
+
+### A.1 Resource information
+
+| Field | Entry |
+|---|---|
+| Resource name/type | |
+| Proposed by | |
+| Assessed with (incl. community participants) | |
+| Date of assessment | |
+
+### A.2 Scores (1 = low / 10 = high)
+
+| Criterion | Guiding question (from Section 7) | Score |
+|---|---|---|
+| Cultural and historical significance | Does the resource carry social, political, or religious narrative value — as with the Aceh royal tombstones, whose inscriptions document the spread of Islam in Nusantara? | /10 |
+| Preservation urgency | Is the resource threatened by weathering, climate, or human activity? UB's temples (from AD 760 onward) and many tombstones already show erosion, discoloration, and cracking. | /10 |
+| Risk of loss of living knowledge | Is intangible heritage endangered by the decline of its practitioners? TU prioritized the Sarangi precisely because the tradition, passed down within specific families, is fading. | /10 |
+| Expert and community input | Have specialists assessed condition and value, and are stakeholders shaping priorities, as USK did with MAPESA and BPK Wilayah I? | /10 |
+| Feasibility | Do access, permissions, logistics, and the available technology make high-quality capture realistic within the project timeline? | /10 |
+
+### A.3 Plot your scores
+
+![Blank pentagon radar chart for plotting the five scores](images/radar_selection.png)
+
+Mark each score on its axis and connect the five points.
+
+**How to read the shape.** There is no pass/fail threshold: the pentagon's shape is a discussion tool. A resource with high urgency but low feasibility signals "secure partnerships, permits, or funding first"; low community input signals "consult before deciding" rather than "reject."
+
+### A.4 Reasoning
+
+| Criterion | Notes / evidence |
+|---|---|
+| Cultural and historical significance | |
+| Preservation urgency | |
+| Risk of loss of living knowledge | |
+| Expert and community input | |
+| Feasibility | |
+
+### A.5 Additional information
+
+You may optionally include images or other media in this section.

@@ -36,6 +36,7 @@ We welcome input from researchers, students, practitioners, and communities ever
 
 ```
 ├── guideline.md        # The guideline (single source of truth)
+├── appendix/           # Fill-in worksheets (e.g., selection self-assessment sheet)
 ├── images/             # Photographs and diagrams
 ├── release-assets/     # Word (.docx) version per release
 ├── CONTRIBUTING.md     # How to propose changes
